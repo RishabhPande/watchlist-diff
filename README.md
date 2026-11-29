@@ -69,6 +69,16 @@ not the same as source-change cadence.
   source URL, `entity_match` and `list_membership` kept apart, and no expected
   party on `synthetic` queries. Run `python3 scripts/validate_fixtures.py`; the
   unit tests run with `python3 -m unittest discover -s tests`.
+- `scripts/compare_with_sdn_snapshot.py` - a literal name lookup of each SDN
+  fixture party in an SDN.CSV you download yourself. It reports no hit, one
+  record, or several candidate records. It is not a test: it never fails a
+  fixture and does not evaluate any listed or not_listed assertion, which stay
+  tied to the notice date. A snapshot cannot show what the list said on that
+  date, and no hit does not mean delisted or clear. Name equality is not record
+  identity. Aliases (ALT.CSV) and NS-MBS are not read. You must pass
+  `--snapshot-source` and `--snapshot-date`; both are printed back unchecked,
+  because the CSV carries no date. Run
+  `python3 scripts/compare_with_sdn_snapshot.py SDN.CSV --snapshot-source "..." --snapshot-date YYYY-MM-DD`.
 
 ## Known limitations of this starter
 
