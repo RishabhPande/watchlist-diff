@@ -4,8 +4,9 @@ A dated log of changes to public sanctions watchlists - starting with OFAC's
 SDN and Non-SDN lists - with each change converted into regression fixtures for
 name-matching and screening systems.
 
-> **Status: active since Nov 2, 2026.** Fixtures and two hand-written change
-> entries; there is no diff implementation and no test harness yet. The sources
+> **Status: active since Nov 2, 2026.** Fixtures, hand-written change entries
+> and a structure check for the fixture file; there is no diff implementation
+> and no matcher harness yet. The sources
 > below are checked daily, with entries added when real list changes occur,
 > through pull requests reviewed by the owner.
 
@@ -20,8 +21,9 @@ name-matching and screening systems.
 
 - Not a mirror or redistribution of watchlist data. Only the specific records
   needed for fixtures are quoted, from primary US government sources.
-- Not an executable test suite. `tests/regression-cases.json` is a fixture file
-  a future harness would consume; no harness exists in this starter.
+- Not a matcher test suite. `tests/regression-cases.json` is a fixture file a
+  future harness would consume. `scripts/validate_fixtures.py` checks only the
+  file's structure (see below); it runs no name matcher.
 - Not a screening tool, and not legal or compliance advice. A name match is a
   prompt for analyst review, never a legal determination on its own.
 
@@ -62,6 +64,11 @@ not the same as source-change cadence.
   the primary notice.
 - `tests/regression-cases.json` - fixtures derived from the changes. Each
   case: a query, an expected party or expected list-membership state, and why.
+- `scripts/validate_fixtures.py` - checks every fixture: unique ids, id date
+  equal to the OFAC notice date, a change file that exists, a primary OFAC
+  source URL, `entity_match` and `list_membership` kept apart, and no expected
+  party on `synthetic` queries. Run `python3 scripts/validate_fixtures.py`; the
+  unit tests run with `python3 -m unittest discover -s tests`.
 
 ## Known limitations of this starter
 
