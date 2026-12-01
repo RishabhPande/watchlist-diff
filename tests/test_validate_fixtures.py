@@ -72,6 +72,19 @@ class CaseRules(unittest.TestCase):
         out = problems_for(ENTITY, change="changes/does-not-exist.md")
         self.assertTrue(any("change file not found" in p for p in out))
 
+    def test_change_file_must_cite_the_case_source(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            change = Path(tmp) / "changes" / "note.md"
+            change.parent.mkdir()
+            change.write_text("Cites a different notice: "
+                              "https://ofac.treasury.gov/recent-actions/20261029\n",
+                              encoding="utf-8")
+            case = {**ENTITY, "change": "changes/note.md"}
+            out = vf.check_case(case, tmp)
+            self.assertTrue(any("does not cite the case source" in p for p in out))
+            change.write_text("Source: " + ENTITY["source"] + "\n", encoding="utf-8")
+            self.assertEqual(vf.check_case(case, tmp), [])
+
     def test_unknown_assertion(self):
         self.assertTrue(problems_for(ENTITY, assertion="fuzzy_match"))
 
