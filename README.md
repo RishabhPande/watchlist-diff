@@ -65,10 +65,10 @@ not the same as source-change cadence.
 - `tests/regression-cases.json` - fixtures derived from the changes. Each
   case: a query, an expected party or expected list-membership state, and why.
 - `scripts/validate_fixtures.py` - checks every fixture: unique ids, id date
-  equal to the OFAC notice date, a change file that exists, a primary OFAC
-  source URL, `entity_match` and `list_membership` kept apart, and no expected
-  party on `synthetic` queries. Run `python3 scripts/validate_fixtures.py`; the
-  unit tests run with `python3 -m unittest discover -s tests`.
+  equal to the OFAC notice date, a change file that exists and cites the
+  case's source URL, a primary OFAC source URL, `entity_match` and
+  `list_membership` kept apart, and no expected party on `synthetic` queries.
+  Run `python3 scripts/validate_fixtures.py`; the unit tests run with `python3 -m unittest discover -s tests`.
 - `scripts/compare_with_sdn_snapshot.py` - a literal name lookup of each SDN
   fixture party in an SDN.CSV you download yourself. It reports no hit, one
   record, or several candidate records. It is not a test: it never fails a

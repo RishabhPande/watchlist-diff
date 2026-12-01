@@ -60,8 +60,11 @@ def check_case(case, root=ROOT):
         if source_date != id_match.group(1):
             bad(f"id date {id_match.group(1)} does not match source date {source_date}")
 
-    if not (Path(root) / case["change"]).is_file():
+    change_path = Path(root) / case["change"]
+    if not change_path.is_file():
         bad(f"change file not found: {case['change']}")
+    elif case["source"] not in change_path.read_text(encoding="utf-8"):
+        bad(f"change file does not cite the case source {case['source']}")
 
     if case["assertion"] not in ASSERTIONS:
         bad(f"assertion must be one of {sorted(ASSERTIONS)}")
