@@ -969,6 +969,33 @@
     "state": "not_listed"
    },
    "why": "Deleted under [BELARUS]; exact Belarusian Cyrillic form printed on the deleted entries. Exact-string lookup only, not evidence of cross-script matching. Asserts only: not on the SDN List as of 2026-10-21 per this notice. Says nothing about other lists or programs, and is not a clearance."
+  },
+  {
+   "id": "WLD-2026-12-02-001",
+   "change": "changes/2026-12-02-sdn-iran-designation.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261202",
+   "list": "SDN",
+   "assertion": "list_membership",
+   "query": "BUTT, Omer Farooq",
+   "query_kind": "listed_name",
+   "expected_party": "BUTT, Omer Farooq",
+   "expected_membership": {
+    "list": "SDN",
+    "as_of": "2026-12-02",
+    "state": "listed"
+   },
+   "why": "Added on 2026-12-02 (IRAN-EO13902). Asserts only: listed on the SDN List as of 2026-12-02 per this notice."
+  },
+  {
+   "id": "WLD-2026-12-02-002",
+   "change": "changes/2026-12-02-sdn-iran-designation.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261202",
+   "list": "SDN",
+   "assertion": "entity_match",
+   "query": "BUTT, Umar Farooq",
+   "query_kind": "listed_alias",
+   "expected_party": "BUTT, Omer Farooq",
+   "why": "Exact a.k.a. quoted in the notice (Umar/Omer vowel transliteration pair on one person). Tests whether this alias string resolves to the primary name."
   }
  ],
  "planned_case_kinds": [
