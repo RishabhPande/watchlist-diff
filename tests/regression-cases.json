@@ -996,6 +996,166 @@
    "query_kind": "listed_alias",
    "expected_party": "BUTT, Omer Farooq",
    "why": "Exact a.k.a. quoted in the notice (Umar/Omer vowel transliteration pair on one person). Tests whether this alias string resolves to the primary name."
+  },
+  {
+   "id": "WLD-2026-12-07-001",
+   "change": "changes/2026-12-07-sdn-updates-and-removals.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261207",
+   "list": "SDN",
+   "assertion": "list_membership",
+   "query": "GOMEZ BUSTAMANTE, Luis Alfonso",
+   "query_kind": "listed_name",
+   "expected_party": "GOMEZ BUSTAMANTE, Luis Alfonso",
+   "expected_membership": {
+    "list": "SDN",
+    "as_of": "2026-12-07",
+    "state": "listed"
+   },
+   "why": "Record updated on 2026-12-07 (address lines shortened, nationality and gender added), not deleted. Asserts only: still listed on the SDN List as of 2026-12-07 per this notice."
+  },
+  {
+   "id": "WLD-2026-12-07-002",
+   "change": "changes/2026-12-07-sdn-updates-and-removals.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261207",
+   "list": "SDN",
+   "assertion": "list_membership",
+   "query": "BRDJANIN, Radoslav",
+   "query_kind": "listed_name",
+   "expected_party": "BRDJANIN, Radoslav",
+   "expected_membership": {
+    "list": "SDN",
+    "as_of": "2026-12-07",
+    "state": "not_listed"
+   },
+   "why": "Deleted under [BALKANS]. Asserts only: not on the SDN List as of 2026-12-07 per this notice. Says nothing about other lists or programs, and is not a clearance."
+  },
+  {
+   "id": "WLD-2026-12-07-003",
+   "change": "changes/2026-12-07-sdn-updates-and-removals.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261207",
+   "list": "SDN",
+   "assertion": "list_membership",
+   "query": "AGRICOLA DOIMA DEL NORTE DEL VALLE LTDA.",
+   "query_kind": "listed_name",
+   "expected_party": "AGRICOLA DOIMA DEL NORTE DEL VALLE LTDA.",
+   "expected_membership": {
+    "list": "SDN",
+    "as_of": "2026-12-07",
+    "state": "not_listed"
+   },
+   "why": "Deleted under [SDNT]. Asserts only: not on the SDN List as of 2026-12-07 per this notice. Says nothing about other lists or programs, and is not a clearance."
+  },
+  {
+   "id": "WLD-2026-12-07-004",
+   "change": "changes/2026-12-07-sdn-updates-and-removals.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261207",
+   "list": "SDN",
+   "assertion": "list_membership",
+   "query": "GAVIOTAS LTDA.",
+   "query_kind": "listed_name",
+   "expected_party": "GAVIOTAS LTDA.",
+   "expected_membership": {
+    "list": "SDN",
+    "as_of": "2026-12-07",
+    "state": "not_listed"
+   },
+   "why": "Deleted under [SDNT]. Asserts only: not on the SDN List as of 2026-12-07 per this notice. Says nothing about other lists or programs, and is not a clearance."
+  },
+  {
+   "id": "WLD-2026-12-07-005",
+   "change": "changes/2026-12-07-sdn-updates-and-removals.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261207",
+   "list": "SDN",
+   "assertion": "list_membership",
+   "query": "HOTEL SIN PECADOS",
+   "query_kind": "listed_alias",
+   "expected_party": "GAVIOTAS LTDA.",
+   "expected_membership": {
+    "list": "SDN",
+    "as_of": "2026-12-07",
+    "state": "not_listed"
+   },
+   "why": "Deleted under [SDNT]; exact a.k.a. quoted in the notice, also deleted as its own alias-named record. Tests that every variant record is removed. Asserts only: not on the SDN List as of 2026-12-07 per this notice. Says nothing about other lists or programs, and is not a clearance."
+  },
+  {
+   "id": "WLD-2026-12-07-006",
+   "change": "changes/2026-12-07-sdn-updates-and-removals.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261207",
+   "list": "SDN",
+   "assertion": "list_membership",
+   "query": "BELTRAN LEYVA, Arturo",
+   "query_kind": "listed_name",
+   "expected_party": "BELTRAN LEYVA, Arturo",
+   "expected_membership": {
+    "list": "SDN",
+    "as_of": "2026-12-07",
+    "state": "not_listed"
+   },
+   "why": "Deleted under [SDNTK]. Asserts only: not on the SDN List as of 2026-12-07 per this notice. Says nothing about other lists or programs, and is not a clearance."
+  },
+  {
+   "id": "WLD-2026-12-07-007",
+   "change": "changes/2026-12-07-sdn-updates-and-removals.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261207",
+   "list": "SDN",
+   "assertion": "list_membership",
+   "query": "\"EL BARBAS\"",
+   "query_kind": "listed_alias",
+   "expected_party": "BELTRAN LEYVA, Arturo",
+   "expected_membership": {
+    "list": "SDN",
+    "as_of": "2026-12-07",
+    "state": "not_listed"
+   },
+   "why": "Deleted under [SDNTK]; exact a.k.a. quoted in the notice, also deleted as its own alias-named record. Tests that every variant record is removed. Asserts only: not on the SDN List as of 2026-12-07 per this notice. Says nothing about other lists or programs, and is not a clearance."
+  },
+  {
+   "id": "WLD-2026-12-07-008",
+   "change": "changes/2026-12-07-sdn-updates-and-removals.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261207",
+   "list": "SDN",
+   "assertion": "list_membership",
+   "query": "ERPAC",
+   "query_kind": "listed_alias",
+   "expected_party": "EJERCITO REVOLUCIONARIO POPULAR ANTITERRORISTA DE COLOMBIA",
+   "expected_membership": {
+    "list": "SDN",
+    "as_of": "2026-12-07",
+    "state": "not_listed"
+   },
+   "why": "Deleted under [SDNTK]; exact a.k.a. quoted in the notice, also deleted as its own alias-named record. Asserts only: not on the SDN List as of 2026-12-07 per this notice. Says nothing about other lists or programs, and is not a clearance."
+  },
+  {
+   "id": "WLD-2026-12-07-009",
+   "change": "changes/2026-12-07-sdn-updates-and-removals.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261207",
+   "list": "SDN",
+   "assertion": "list_membership",
+   "query": "FELIX FELIX, Manuel",
+   "query_kind": "listed_name",
+   "expected_party": "FELIX FELIX, Manuel",
+   "expected_membership": {
+    "list": "SDN",
+    "as_of": "2026-12-07",
+    "state": "not_listed"
+   },
+   "why": "Deleted under [SDNTK]. Asserts only: not on the SDN List as of 2026-12-07 per this notice. Says nothing about other lists or programs, and is not a clearance."
+  },
+  {
+   "id": "WLD-2026-12-07-010",
+   "change": "changes/2026-12-07-sdn-updates-and-removals.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261207",
+   "list": "SDN",
+   "assertion": "list_membership",
+   "query": "\"EL ONDEADO\"",
+   "query_kind": "listed_alias",
+   "expected_party": "FELIX FELIX, Manuel",
+   "expected_membership": {
+    "list": "SDN",
+    "as_of": "2026-12-07",
+    "state": "not_listed"
+   },
+   "why": "Deleted under [SDNTK]; exact a.k.a. quoted in the notice. Tests that alias-named records are removed with the primary. Asserts only: not on the SDN List as of 2026-12-07 per this notice. Says nothing about other lists or programs, and is not a clearance."
   }
  ],
  "planned_case_kinds": [
