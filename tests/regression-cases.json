@@ -1156,6 +1156,146 @@
     "state": "not_listed"
    },
    "why": "Deleted under [SDNTK]; exact a.k.a. quoted in the notice. Tests that alias-named records are removed with the primary. Asserts only: not on the SDN List as of 2026-12-07 per this notice. Says nothing about other lists or programs, and is not a clearance."
+  },
+  {
+   "id": "WLD-2026-12-08-001",
+   "change": "changes/2026-12-08-sdn-iran-ct-designations-and-removals.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261208",
+   "list": "SDN",
+   "assertion": "list_membership",
+   "query": "AVERIN, Kirill Vladimirovich",
+   "query_kind": "listed_name",
+   "expected_party": "AVERIN, Kirill Vladimirovich",
+   "expected_membership": {
+    "list": "SDN",
+    "as_of": "2026-12-08",
+    "state": "listed"
+   },
+   "why": "Added on 2026-12-08 ([SDGT], linked to ALLIED CHARTERING S.A.). Asserts only: listed on the SDN List as of 2026-12-08 per this notice."
+  },
+  {
+   "id": "WLD-2026-12-08-002",
+   "change": "changes/2026-12-08-sdn-iran-ct-designations-and-removals.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261208",
+   "list": "SDN",
+   "assertion": "entity_match",
+   "query": "BARANSKY, Victor Sergeevich",
+   "query_kind": "listed_alias",
+   "expected_party": "BARANSKYI, Viktor",
+   "why": "Exact a.k.a. quoted in the notice (transliteration variant of the primary name, [IRAN-EO13902]). Tests whether this alias string resolves to the primary name."
+  },
+  {
+   "id": "WLD-2026-12-08-003",
+   "change": "changes/2026-12-08-sdn-iran-ct-designations-and-removals.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261208",
+   "list": "SDN",
+   "assertion": "entity_match",
+   "query": "HAMID, Karim Muhammad Uthman",
+   "query_kind": "listed_alias",
+   "expected_party": "HAMED, Karim Mohamed Osman",
+   "why": "Exact a.k.a. quoted in the notice ([SDGT]). Tests whether this alias string resolves to the primary name."
+  },
+  {
+   "id": "WLD-2026-12-08-004",
+   "change": "changes/2026-12-08-sdn-iran-ct-designations-and-removals.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261208",
+   "list": "SDN",
+   "assertion": "entity_match",
+   "query": "ROMANOVSCAIA, Alina",
+   "query_kind": "listed_alias",
+   "expected_party": "SAMSON, Alina",
+   "why": "Exact a.k.a. on the SAMSON, Alina record. ROMANOVSCAIA, Ludmila is a separate listed individual; a shared surname does not make a query for one the other."
+  },
+  {
+   "id": "WLD-2026-12-08-005",
+   "change": "changes/2026-12-08-sdn-iran-ct-designations-and-removals.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261208",
+   "list": "SDN",
+   "assertion": "list_membership",
+   "query": "ALLIED CHARTERING S.A.",
+   "query_kind": "listed_name",
+   "expected_party": "ALLIED CHARTERING S.A.",
+   "expected_membership": {
+    "list": "SDN",
+    "as_of": "2026-12-08",
+    "state": "listed"
+   },
+   "why": "Added on 2026-12-08 ([SDGT] [IFSR]). Asserts only: listed on the SDN List as of 2026-12-08 per this notice."
+  },
+  {
+   "id": "WLD-2026-12-08-006",
+   "change": "changes/2026-12-08-sdn-iran-ct-designations-and-removals.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261208",
+   "list": "SDN",
+   "assertion": "entity_match",
+   "query": "ARADAS ENERGY DMCC",
+   "query_kind": "listed_alias",
+   "expected_party": "ARADAS ENERGY FZCO",
+   "why": "Exact a.k.a. quoted in the notice ([SDGT]); legal-form suffix differs (FZCO / DMCC). Tests whether this alias string is covered."
+  },
+  {
+   "id": "WLD-2026-12-08-007",
+   "change": "changes/2026-12-08-sdn-iran-ct-designations-and-removals.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261208",
+   "list": "SDN",
+   "assertion": "list_membership",
+   "query": "HAO FAN",
+   "query_kind": "listed_name",
+   "expected_party": "HAO FAN",
+   "expected_membership": {
+    "list": "SDN",
+    "as_of": "2026-12-08",
+    "state": "listed"
+   },
+   "why": "Vessel added on 2026-12-08 ([IRAN-EO13902]). Asserts only: listed on the SDN List as of 2026-12-08 per this notice."
+  },
+  {
+   "id": "WLD-2026-12-08-008",
+   "change": "changes/2026-12-08-sdn-iran-ct-designations-and-removals.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261208",
+   "list": "SDN",
+   "assertion": "list_membership",
+   "query": "3NOD DIGITAL HONG KONG LIMITED",
+   "query_kind": "listed_name",
+   "expected_party": "3NOD DIGITAL HONG KONG LIMITED",
+   "expected_membership": {
+    "list": "SDN",
+    "as_of": "2026-12-08",
+    "state": "not_listed"
+   },
+   "why": "Deleted under [RUSSIA-EO14024]. Asserts only: not on the SDN List as of 2026-12-08 per this notice. Says nothing about other lists or programs, and is not a clearance."
+  },
+  {
+   "id": "WLD-2026-12-08-009",
+   "change": "changes/2026-12-08-sdn-iran-ct-designations-and-removals.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261208",
+   "list": "SDN",
+   "assertion": "list_membership",
+   "query": "DISTRIBUIDORA Y COMERCIALIZADORA ATAF",
+   "query_kind": "listed_name",
+   "expected_party": "DISTRIBUIDORA Y COMERCIALIZADORA ATAF",
+   "expected_membership": {
+    "list": "SDN",
+    "as_of": "2026-12-08",
+    "state": "not_listed"
+   },
+   "why": "Deleted under [SDGT] [ILLICIT-DRUGS-EO14059]. Asserts only: not on the SDN List as of 2026-12-08 per this notice. Says nothing about other lists or programs, and is not a clearance."
+  },
+  {
+   "id": "WLD-2026-12-08-010",
+   "change": "changes/2026-12-08-sdn-iran-ct-designations-and-removals.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261208",
+   "list": "SDN",
+   "assertion": "list_membership",
+   "query": "DISTRIBUIDORA Y COMERCIALIZADORA ATAF S.A.S.",
+   "query_kind": "listed_alias",
+   "expected_party": "DISTRIBUIDORA Y COMERCIALIZADORA ATAF",
+   "expected_membership": {
+    "list": "SDN",
+    "as_of": "2026-12-08",
+    "state": "not_listed"
+   },
+   "why": "Deleted under [SDGT] [ILLICIT-DRUGS-EO14059]; exact a.k.a. quoted in the notice, also deleted as its own record. Tests that every variant record is removed. Asserts only: not on the SDN List as of 2026-12-08 per this notice. Says nothing about other lists or programs, and is not a clearance."
   }
  ],
  "planned_case_kinds": [
