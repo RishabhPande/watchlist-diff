@@ -1296,6 +1296,136 @@
     "state": "not_listed"
    },
    "why": "Deleted under [SDGT] [ILLICIT-DRUGS-EO14059]; exact a.k.a. quoted in the notice, also deleted as its own record. Tests that every variant record is removed. Asserts only: not on the SDN List as of 2026-12-08 per this notice. Says nothing about other lists or programs, and is not a clearance."
+  },
+  {
+   "id": "WLD-2026-12-09-001",
+   "change": "changes/2026-12-09-sdn-cjng-counter-terrorism-designations.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261209",
+   "list": "SDN",
+   "assertion": "list_membership",
+   "query": "ARELLANO SANCHEZ, Eduardo",
+   "query_kind": "listed_name",
+   "expected_party": "ARELLANO SANCHEZ, Eduardo",
+   "expected_membership": {
+    "list": "SDN",
+    "as_of": "2026-12-09",
+    "state": "listed"
+   },
+   "why": "Added on 2026-12-09 ([SDGT] [ILLICIT-DRUGS-EO14059]). Asserts only: listed on the SDN List as of 2026-12-09 per this notice."
+  },
+  {
+   "id": "WLD-2026-12-09-002",
+   "change": "changes/2026-12-09-sdn-cjng-counter-terrorism-designations.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261209",
+   "list": "SDN",
+   "assertion": "list_membership",
+   "query": "MEDRANO PALOMERA, Roberto",
+   "query_kind": "listed_name",
+   "expected_party": "MEDRANO PALOMERA, Roberto",
+   "expected_membership": {
+    "list": "SDN",
+    "as_of": "2026-12-09",
+    "state": "listed"
+   },
+   "why": "Added on 2026-12-09 ([SDGT] [ILLICIT-DRUGS-EO14059]). Asserts only: listed on the SDN List as of 2026-12-09 per this notice."
+  },
+  {
+   "id": "WLD-2026-12-09-003",
+   "change": "changes/2026-12-09-sdn-cjng-counter-terrorism-designations.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261209",
+   "list": "SDN",
+   "assertion": "entity_match",
+   "query": "Don Vicky",
+   "query_kind": "listed_alias",
+   "expected_party": "CONEJO CHAVEZ, Virginio",
+   "why": "Exact a.k.a. quoted in the notice (nickname, [SDGT]). Tests whether this nickname string resolves to the primary name; a nickname alone is weak evidence of identity."
+  },
+  {
+   "id": "WLD-2026-12-09-004",
+   "change": "changes/2026-12-09-sdn-cjng-counter-terrorism-designations.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261209",
+   "list": "SDN",
+   "assertion": "entity_match",
+   "query": "Sierra 1",
+   "query_kind": "listed_alias",
+   "expected_party": "MURILLO PINEDA, Jose Ranferi",
+   "why": "Exact a.k.a. quoted in the notice (nickname). MURILLO PINEDA, Ranferi Eduardo is a separate listed record; a shared surname does not make a query for one the other."
+  },
+  {
+   "id": "WLD-2026-12-09-005",
+   "change": "changes/2026-12-09-sdn-cjng-counter-terrorism-designations.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261209",
+   "list": "SDN",
+   "assertion": "list_membership",
+   "query": "MURILLO PINEDA, Ranferi Eduardo",
+   "query_kind": "listed_name",
+   "expected_party": "MURILLO PINEDA, Ranferi Eduardo",
+   "expected_membership": {
+    "list": "SDN",
+    "as_of": "2026-12-09",
+    "state": "listed"
+   },
+   "why": "Added on 2026-12-09 as its own record, separate from MURILLO PINEDA, Jose Ranferi. Asserts only: listed on the SDN List as of 2026-12-09 per this notice."
+  },
+  {
+   "id": "WLD-2026-12-09-006",
+   "change": "changes/2026-12-09-sdn-cjng-counter-terrorism-designations.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261209",
+   "list": "SDN",
+   "assertion": "list_membership",
+   "query": "CENTRO CAMBIARIO TIO SAM S.A. DE C.V.",
+   "query_kind": "listed_name",
+   "expected_party": "CENTRO CAMBIARIO TIO SAM S.A. DE C.V.",
+   "expected_membership": {
+    "list": "SDN",
+    "as_of": "2026-12-09",
+    "state": "listed"
+   },
+   "why": "Entity added on 2026-12-09 ([SDGT] [ILLICIT-DRUGS-EO14059]). Asserts only: listed on the SDN List as of 2026-12-09 per this notice."
+  },
+  {
+   "id": "WLD-2026-12-09-007",
+   "change": "changes/2026-12-09-sdn-cjng-counter-terrorism-designations.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261209",
+   "list": "SDN",
+   "assertion": "entity_match",
+   "query": "DOLARES BARATOS GDL",
+   "query_kind": "listed_alias",
+   "expected_party": "CENTRO CAMBIARIO TIO SAM S.A. DE C.V.",
+   "why": "Exact a.k.a. quoted in the notice. Tests whether this alias string resolves to the primary entity name."
+  },
+  {
+   "id": "WLD-2026-12-09-008",
+   "change": "changes/2026-12-09-sdn-cjng-counter-terrorism-designations.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261209",
+   "list": "SDN",
+   "assertion": "entity_match",
+   "query": "GORILLA CROWN",
+   "query_kind": "listed_alias",
+   "expected_party": "GRUPO EMPRESARIAL GORILLA CROWN S.A. DE C.V.",
+   "why": "Exact a.k.a. quoted in the notice; the short form drops the company-form suffix. Tests alias coverage."
+  },
+  {
+   "id": "WLD-2026-12-09-009",
+   "change": "changes/2026-12-09-sdn-cjng-counter-terrorism-designations.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261209",
+   "list": "SDN",
+   "assertion": "entity_match",
+   "query": "ASADERO RANCHO ELIZABETH",
+   "query_kind": "listed_alias",
+   "expected_party": "RANCHO ELIZABETH",
+   "why": "Exact a.k.a. quoted in the notice. Tests whether this alias string resolves to the primary name."
+  },
+  {
+   "id": "WLD-2026-12-09-010",
+   "change": "changes/2026-12-09-sdn-cjng-counter-terrorism-designations.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261209",
+   "list": "SDN",
+   "assertion": "entity_match",
+   "query": "Rey Mago",
+   "query_kind": "listed_alias",
+   "expected_party": "FLORES MENDOZA, Severo",
+   "why": "Exact a.k.a. on the record updated 2026-12-09 (printed REY MAGO before, Rey Mago after; letter case only). Tests that case does not affect alias resolution."
   }
  ],
  "planned_case_kinds": [
