@@ -1426,6 +1426,87 @@
    "query_kind": "listed_alias",
    "expected_party": "FLORES MENDOZA, Severo",
    "why": "Exact a.k.a. on the record updated 2026-12-09 (printed REY MAGO before, Rey Mago after; letter case only). Tests that case does not affect alias resolution."
+  },
+  {
+   "id": "WLD-2026-12-10-001",
+   "change": "changes/2026-12-10-sdn-ct-designations-and-update.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261210",
+   "list": "SDN",
+   "assertion": "list_membership",
+   "query": "AL-AWLAKI, Sa'ad bin Atef",
+   "query_kind": "listed_name",
+   "expected_party": "AL-AWLAKI, Sa'ad bin Atef",
+   "expected_membership": {
+    "list": "SDN",
+    "as_of": "2026-12-10",
+    "state": "listed"
+   },
+   "why": "Added on 2026-12-10 ([SDGT], linked to AL-QA'IDA IN THE ARABIAN PENINSULA). Asserts only: listed on the SDN List as of 2026-12-10 per this notice."
+  },
+  {
+   "id": "WLD-2026-12-10-002",
+   "change": "changes/2026-12-10-sdn-ct-designations-and-update.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261210",
+   "list": "SDN",
+   "assertion": "list_membership",
+   "query": "AL-QOSI, Ibrahim Ahmed Mahmoud",
+   "query_kind": "listed_name",
+   "expected_party": "AL-QOSI, Ibrahim Ahmed Mahmoud",
+   "expected_membership": {
+    "list": "SDN",
+    "as_of": "2026-12-10",
+    "state": "listed"
+   },
+   "why": "Added on 2026-12-10 ([SDGT], linked to AL-QA'IDA IN THE ARABIAN PENINSULA). Asserts only: listed on the SDN List as of 2026-12-10 per this notice."
+  },
+  {
+   "id": "WLD-2026-12-10-003",
+   "change": "changes/2026-12-10-sdn-ct-designations-and-update.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261210",
+   "list": "SDN",
+   "assertion": "entity_match",
+   "query": "AL-'ATIQI AL-'AWLAQI, Sa'd Muhammad 'Ali 'Atif",
+   "query_kind": "listed_alias",
+   "expected_party": "AL-AWLAKI, Sa'ad bin Atef",
+   "why": "Exact a.k.a. quoted in the notice (transliteration variant, [SDGT]). Tests whether this alias string resolves to the primary name."
+  },
+  {
+   "id": "WLD-2026-12-10-004",
+   "change": "changes/2026-12-10-sdn-ct-designations-and-update.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261210",
+   "list": "SDN",
+   "assertion": "entity_match",
+   "query": "AL-SUDANI, Khubayb",
+   "query_kind": "listed_alias",
+   "expected_party": "AL-QOSI, Ibrahim Ahmed Mahmoud",
+   "why": "Exact a.k.a. quoted in the notice (nickname, [SDGT]). Tests whether this nickname string resolves to the primary name; a nickname alone is weak evidence of identity."
+  },
+  {
+   "id": "WLD-2026-12-10-005",
+   "change": "changes/2026-12-10-sdn-ct-designations-and-update.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261210",
+   "list": "SDN",
+   "assertion": "list_membership",
+   "query": "NABAGALA, Hamidah",
+   "query_kind": "listed_name",
+   "expected_party": "NABAGALA, Hamidah",
+   "expected_membership": {
+    "list": "SDN",
+    "as_of": "2026-12-10",
+    "state": "listed"
+   },
+   "why": "Existing entry updated on 2026-12-10; the name stays listed ([SDGT], linked to ISLAMIC STATE OF IRAQ AND THE LEVANT). A changed entry is not a removal. Asserts only: listed on the SDN List as of 2026-12-10 per this notice."
+  },
+  {
+   "id": "WLD-2026-12-10-006",
+   "change": "changes/2026-12-10-sdn-ct-designations-and-update.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261210",
+   "list": "SDN",
+   "assertion": "entity_match",
+   "query": "NABAGGALA, Hamida",
+   "query_kind": "listed_alias",
+   "expected_party": "NABAGALA, Hamidah",
+   "why": "Exact a.k.a. on the record updated 2026-12-10 (spelling variant). Tests that single versus double G and a dropped final letter do not break alias resolution."
   }
  ],
  "planned_case_kinds": [
