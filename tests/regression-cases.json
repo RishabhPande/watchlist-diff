@@ -1507,6 +1507,242 @@
    "query_kind": "listed_alias",
    "expected_party": "NABAGALA, Hamidah",
    "why": "Exact a.k.a. on the record updated 2026-12-10 (spelling variant). Tests that single versus double G and a dropped final letter do not break alias resolution."
+  },
+  {
+   "id": "WLD-2026-12-15-001",
+   "change": "changes/2026-12-15-sdn-cyber-designations.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261215",
+   "list": "SDN",
+   "assertion": "list_membership",
+   "query": "KIMLEAP, Phat",
+   "query_kind": "listed_name",
+   "expected_party": "KIMLEAP, Phat",
+   "expected_membership": {
+    "list": "SDN",
+    "as_of": "2026-12-15",
+    "state": "listed"
+   },
+   "why": "Listed on the SDN List as of 2026-12-15 per the OFAC addition notice ([CYBER4])."
+  },
+  {
+   "id": "WLD-2026-12-15-002",
+   "change": "changes/2026-12-15-sdn-cyber-designations.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261215",
+   "list": "SDN",
+   "assertion": "list_membership",
+   "query": "SOPHAT, Ban",
+   "query_kind": "listed_name",
+   "expected_party": "SOPHAT, Ban",
+   "expected_membership": {
+    "list": "SDN",
+    "as_of": "2026-12-15",
+    "state": "listed"
+   },
+   "why": "Listed on the SDN List as of 2026-12-15 per the OFAC addition notice ([CYBER4])."
+  },
+  {
+   "id": "WLD-2026-12-15-003",
+   "change": "changes/2026-12-15-sdn-cyber-designations.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261215",
+   "list": "SDN",
+   "assertion": "list_membership",
+   "query": "BEST CAMBODIA SECURITY SERVICE CO., LTD.",
+   "query_kind": "listed_name",
+   "expected_party": "BEST CAMBODIA SECURITY SERVICE CO., LTD.",
+   "expected_membership": {
+    "list": "SDN",
+    "as_of": "2026-12-15",
+    "state": "listed"
+   },
+   "why": "Listed on the SDN List as of 2026-12-15 per the OFAC addition notice ([CYBER4])."
+  },
+  {
+   "id": "WLD-2026-12-15-004",
+   "change": "changes/2026-12-15-sdn-cyber-designations.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261215",
+   "list": "SDN",
+   "assertion": "list_membership",
+   "query": "DARA SECURITY SERVICE CO., LTD.",
+   "query_kind": "listed_name",
+   "expected_party": "DARA SECURITY SERVICE CO., LTD.",
+   "expected_membership": {
+    "list": "SDN",
+    "as_of": "2026-12-15",
+    "state": "listed"
+   },
+   "why": "Listed on the SDN List as of 2026-12-15 per the OFAC addition notice ([CYBER4])."
+  },
+  {
+   "id": "WLD-2026-12-15-005",
+   "change": "changes/2026-12-15-sdn-cyber-designations.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261215",
+   "list": "SDN",
+   "assertion": "list_membership",
+   "query": "LAOS MOBILE COMMUNICATIONS SOLE CO LTD",
+   "query_kind": "listed_name",
+   "expected_party": "LAOS MOBILE COMMUNICATIONS SOLE CO LTD",
+   "expected_membership": {
+    "list": "SDN",
+    "as_of": "2026-12-15",
+    "state": "listed"
+   },
+   "why": "Listed on the SDN List as of 2026-12-15 per the OFAC addition notice ([CYBER4])."
+  },
+  {
+   "id": "WLD-2026-12-15-006",
+   "change": "changes/2026-12-15-sdn-cyber-designations.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261215",
+   "list": "SDN",
+   "assertion": "list_membership",
+   "query": "LEAP SOMNANG SECURITY CO., LTD.",
+   "query_kind": "listed_name",
+   "expected_party": "LEAP SOMNANG SECURITY CO., LTD.",
+   "expected_membership": {
+    "list": "SDN",
+    "as_of": "2026-12-15",
+    "state": "listed"
+   },
+   "why": "Listed on the SDN List as of 2026-12-15 per the OFAC addition notice ([CYBER4])."
+  },
+  {
+   "id": "WLD-2026-12-15-007",
+   "change": "changes/2026-12-15-sdn-cyber-designations.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261215",
+   "list": "SDN",
+   "assertion": "list_membership",
+   "query": "SECURITY RESPONSE CAMBODIA CO., LTD.",
+   "query_kind": "listed_name",
+   "expected_party": "SECURITY RESPONSE CAMBODIA CO., LTD.",
+   "expected_membership": {
+    "list": "SDN",
+    "as_of": "2026-12-15",
+    "state": "listed"
+   },
+   "why": "Listed on the SDN List as of 2026-12-15 per the OFAC addition notice ([CYBER4])."
+  },
+  {
+   "id": "WLD-2026-12-15-008",
+   "change": "changes/2026-12-15-sdn-cyber-designations.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261215",
+   "list": "SDN",
+   "assertion": "list_membership",
+   "query": "ZD SECURITY CO., LTD.",
+   "query_kind": "listed_name",
+   "expected_party": "ZD SECURITY CO., LTD.",
+   "expected_membership": {
+    "list": "SDN",
+    "as_of": "2026-12-15",
+    "state": "listed"
+   },
+   "why": "Listed on the SDN List as of 2026-12-15 per the OFAC addition notice ([CYBER4])."
+  },
+  {
+   "id": "WLD-2026-12-15-009",
+   "change": "changes/2026-12-15-sdn-cyber-designations.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261215",
+   "list": "SDN",
+   "assertion": "entity_match",
+   "query": "BCS",
+   "query_kind": "listed_alias",
+   "expected_party": "BEST CAMBODIA SECURITY SERVICE CO., LTD.",
+   "why": "Exact alias in the OFAC notice. Asserts only that the listed alias maps to this named record."
+  },
+  {
+   "id": "WLD-2026-12-15-010",
+   "change": "changes/2026-12-15-sdn-cyber-designations.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261215",
+   "list": "SDN",
+   "assertion": "entity_match",
+   "query": "BIC SECURITY",
+   "query_kind": "listed_alias",
+   "expected_party": "ZD SECURITY CO., LTD.",
+   "why": "Exact alias in the OFAC notice. Asserts only that the listed alias maps to this named record."
+  },
+  {
+   "id": "WLD-2026-12-16-001",
+   "change": "changes/2026-12-16-sdn-counter-narcotics-additions-and-removals.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261216",
+   "list": "SDN",
+   "assertion": "list_membership",
+   "query": "BASSETT, Dwayne Andrew",
+   "query_kind": "listed_name",
+   "expected_party": "BASSETT, Dwayne Andrew",
+   "expected_membership": {
+    "list": "SDN",
+    "as_of": "2026-12-16",
+    "state": "listed"
+   },
+   "why": "Added to the SDN List on 2026-12-16 per the notice."
+  },
+  {
+   "id": "WLD-2026-12-16-002",
+   "change": "changes/2026-12-16-sdn-counter-narcotics-additions-and-removals.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261216",
+   "list": "SDN",
+   "assertion": "list_membership",
+   "query": "BOWEPARTNERS AND ASSOCIATES CORPORATE SERVICES LIMITED",
+   "query_kind": "listed_name",
+   "expected_party": "BOWEPARTNERS AND ASSOCIATES CORPORATE SERVICES LIMITED",
+   "expected_membership": {
+    "list": "SDN",
+    "as_of": "2026-12-16",
+    "state": "listed"
+   },
+   "why": "Added to the SDN List on 2026-12-16 per the notice."
+  },
+  {
+   "id": "WLD-2026-12-16-003",
+   "change": "changes/2026-12-16-sdn-counter-narcotics-additions-and-removals.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261216",
+   "list": "SDN",
+   "assertion": "list_membership",
+   "query": "C6-JET",
+   "query_kind": "listed_name",
+   "expected_party": "C6-JET",
+   "expected_membership": {
+    "list": "SDN",
+    "as_of": "2026-12-16",
+    "state": "listed"
+   },
+   "why": "Added to the SDN List on 2026-12-16 per the notice."
+  },
+  {
+   "id": "WLD-2026-12-16-004",
+   "change": "changes/2026-12-16-sdn-counter-narcotics-additions-and-removals.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261216",
+   "list": "SDN",
+   "assertion": "list_membership",
+   "query": "KIM, Myong Chol",
+   "query_kind": "listed_name",
+   "expected_party": "KIM, Myong Chol",
+   "expected_membership": {
+    "list": "SDN",
+    "as_of": "2026-12-16",
+    "state": "not_listed"
+   },
+   "why": "This record was removed from the SDN List on 2026-12-16 per the notice. This is not a clearance."
+  },
+  {
+   "id": "WLD-2026-12-16-005",
+   "change": "changes/2026-12-16-sdn-counter-narcotics-additions-and-removals.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261216",
+   "list": "SDN",
+   "assertion": "entity_match",
+   "query": "BOWEPARTNERS & ASSOCIATES CORPORATE SERVICES LIMITED",
+   "query_kind": "listed_alias",
+   "expected_party": "BOWEPARTNERS AND ASSOCIATES CORPORATE SERVICES LIMITED",
+   "why": "Exact alias printed in the action notice. This case does not assert current list membership."
+  },
+  {
+   "id": "WLD-2026-12-16-006",
+   "change": "changes/2026-12-16-sdn-counter-narcotics-additions-and-removals.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261216",
+   "list": "SDN",
+   "assertion": "entity_match",
+   "query": "KIM, Myo'ng-Ch'o'l",
+   "query_kind": "listed_alias",
+   "expected_party": "KIM, Myong Chol",
+   "why": "Exact alias printed in the action notice. This case does not assert current list membership."
   }
  ],
  "planned_case_kinds": [
