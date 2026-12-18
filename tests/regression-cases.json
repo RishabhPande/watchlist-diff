@@ -1759,6 +1759,97 @@
     "state": "not_listed"
    },
    "why": "OFAC removed this SDN List record on 2026-12-17. This is specific to the named record, list and date, and is not a clearance."
+  },
+  {
+   "id": "WLD-2026-12-18-001",
+   "change": "changes/2026-12-18-sdn-additions-removals-and-updates.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261218",
+   "list": "SDN",
+   "assertion": "list_membership",
+   "query": "CORONA CHAVEZ, Yuri",
+   "query_kind": "listed_name",
+   "expected_party": "CORONA CHAVEZ, Yuri",
+   "expected_membership": {
+    "list": "SDN",
+    "as_of": "2026-12-18",
+    "state": "listed"
+   },
+   "why": "OFAC added this record to the SDN List on the action date."
+  },
+  {
+   "id": "WLD-2026-12-18-002",
+   "change": "changes/2026-12-18-sdn-additions-removals-and-updates.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261218",
+   "list": "SDN",
+   "assertion": "list_membership",
+   "query": "AACEN SHIPPING AGENCIES PRIVATE LIMITED",
+   "query_kind": "listed_name",
+   "expected_party": "AACEN SHIPPING AGENCIES PRIVATE LIMITED",
+   "expected_membership": {
+    "list": "SDN",
+    "as_of": "2026-12-18",
+    "state": "listed"
+   },
+   "why": "OFAC added this record to the SDN List on the action date."
+  },
+  {
+   "id": "WLD-2026-12-18-003",
+   "change": "changes/2026-12-18-sdn-additions-removals-and-updates.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261218",
+   "list": "SDN",
+   "assertion": "list_membership",
+   "query": "GAS CONCEPT",
+   "query_kind": "listed_name",
+   "expected_party": "GAS CONCEPT",
+   "expected_membership": {
+    "list": "SDN",
+    "as_of": "2026-12-18",
+    "state": "listed"
+   },
+   "why": "OFAC added this record to the SDN List on the action date."
+  },
+  {
+   "id": "WLD-2026-12-18-004",
+   "change": "changes/2026-12-18-sdn-additions-removals-and-updates.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261218",
+   "list": "SDN",
+   "assertion": "list_membership",
+   "query": "BABYLON NAVIGATION DMCC",
+   "query_kind": "listed_name",
+   "expected_party": "BABYLON NAVIGATION DMCC",
+   "expected_membership": {
+    "list": "SDN",
+    "as_of": "2026-12-18",
+    "state": "not_listed"
+   },
+   "why": "OFAC removed this named record from the SDN List on 2026-12-18. This is not a clearance."
+  },
+  {
+   "id": "WLD-2026-12-18-005",
+   "change": "changes/2026-12-18-sdn-additions-removals-and-updates.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261218",
+   "list": "SDN",
+   "assertion": "list_membership",
+   "query": "HAVIN BANK LIMITED",
+   "query_kind": "listed_name",
+   "expected_party": "HAVIN BANK LIMITED",
+   "expected_membership": {
+    "list": "SDN",
+    "as_of": "2026-12-18",
+    "state": "listed"
+   },
+   "why": "OFAC updated this existing record on 2026-12-18; the record remains listed."
+  },
+  {
+   "id": "WLD-2026-12-18-006",
+   "change": "changes/2026-12-18-sdn-additions-removals-and-updates.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261218",
+   "list": "SDN",
+   "assertion": "entity_match",
+   "query": "HAVANA INTERNATIONAL BANK, LTD",
+   "query_kind": "listed_alias",
+   "expected_party": "HAVIN BANK LIMITED",
+   "why": "Exact alias printed in the before and after text. This case asserts name resolution, not current membership."
   }
  ],
  "planned_case_kinds": [
