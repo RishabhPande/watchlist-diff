@@ -49,6 +49,27 @@ class Snapshot(unittest.TestCase):
         self.assertEqual(sorted(self.names["AMBIGUOUS CO"]), ["200", "201"])
         self.assertNotIn("BAD ROW", self.names)
 
+    def test_repeated_rows_do_not_create_additional_record_candidates(self):
+        # Keep first-seen record order, including genuinely distinct IDs.
+        with tempfile.TemporaryDirectory() as directory:
+            csv_path = Path(directory) / "SDN.CSV"
+            csv_path.write_text(
+                '100,"ALPHA, Ann"\n'
+                '100," alpha, ANN "\n'
+                '201,"AMBIGUOUS CO"\n'
+                '200,"AMBIGUOUS CO"\n'
+                '201,"AMBIGUOUS CO"\n'
+                '100,"OTHER NAME"\n',
+                encoding="latin-1",
+            )
+            names = cmp.load_sdn(csv_path)
+        self.assertEqual(cmp.lookup(case("WLD-2026-10-01-001", "ALPHA, Ann"), names),
+                         (cmp.ONE, ["100"]))
+        self.assertEqual(cmp.lookup(case("WLD-2026-10-01-002", "AMBIGUOUS CO"), names),
+                         (cmp.MANY, ["201", "200"]))
+        self.assertEqual(cmp.lookup(case("WLD-2026-10-01-003", "OTHER NAME"), names),
+                         (cmp.ONE, ["100"]))
+
     def test_hit_is_case_insensitive_and_returns_record(self):
         self.assertEqual(cmp.lookup(case("WLD-2026-10-01-001", "alpha, ann"), self.names), (cmp.ONE, ["100"]))
 

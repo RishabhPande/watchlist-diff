@@ -50,15 +50,18 @@ def load_sdn(path):
     """Return {UPPERCASE NAME: [record numbers]}.
 
     SDN.CSV has no header row. Column 0 is the record number, column 1 the
-    name. Rows whose first column is not a number are ignored.
+    name. Rows whose first column is not a number are ignored. Repeated
+    rows with the same name and record number count once. Different record
+    numbers for the same name remain separate candidates, in file order.
     """
     names = {}
     with open(path, newline="", encoding="latin-1") as handle:
         for row in csv.reader(handle):
             if len(row) < 2 or not row[0].strip().isdigit():
                 continue
-            names.setdefault(row[1].strip().upper(), []).append(row[0].strip())
-    return names
+            name, number = row[1].strip().upper(), row[0].strip()
+            names.setdefault(name, {})[number] = None
+    return {name: list(numbers) for name, numbers in names.items()}
 
 
 def lookup(case, names):
