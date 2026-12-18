@@ -1743,6 +1743,22 @@
    "query_kind": "listed_alias",
    "expected_party": "KIM, Myong Chol",
    "why": "Exact alias printed in the action notice. This case does not assert current list membership."
+  },
+  {
+   "id": "WLD-2026-12-17-001",
+   "change": "changes/2026-12-17-sdn-venezuela-removal.md",
+   "source": "https://ofac.treasury.gov/recent-actions/20261217",
+   "list": "SDN",
+   "assertion": "list_membership",
+   "query": "CABELLO CONTRERAS, Daniella Desiree",
+   "query_kind": "listed_name",
+   "expected_party": "CABELLO CONTRERAS, Daniella Desiree",
+   "expected_membership": {
+    "list": "SDN",
+    "as_of": "2026-12-17",
+    "state": "not_listed"
+   },
+   "why": "OFAC removed this SDN List record on 2026-12-17. This is specific to the named record, list and date, and is not a clearance."
   }
  ],
  "planned_case_kinds": [
